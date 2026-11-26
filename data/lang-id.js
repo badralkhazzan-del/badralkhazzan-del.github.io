@@ -309,7 +309,7 @@ PORTFOLIO.i18n.id = {
       "relief-prepositioning": {
         short: "Penempatan awal bantuan bencana",
         type: "Makalah konferensi",
-        statusDetail: "Diterima untuk presentasi",
+        statusDetail: "Dipresentasikan; penghargaan Presenter Terbaik",
         venue: "AIC 2026 ke-16, Universitas Syiah Kuala",
         summary: "Menguji dua asumsi umum dalam penempatan awal bantuan bencana, yaitu bahwa setiap wilayah memiliki peluang banjir yang sama dan bahwa jalan rusak secara independen, untuk 21 kabupaten daratan di Aceh, Indonesia. Model stokastik dua tahap yang dibangun hanya dari data publik menentukan lokasi penyimpanan stok bantuan pada jaringan jalan sepanjang 2.107 km, lalu rencananya diuji pada banjir simulasi dan pada banjir Siklon Senyar November 2025, yang tidak digunakan untuk menyusun rencana mana pun. Pada banjir nyata tersebut, paparan yang diambil dari data desa nasional menurunkan permintaan yang tidak terpenuhi dari 57,2% menjadi 44,3%, sedangkan kerusakan jalan yang saling terkait membantu terutama karena jalan terputus secara berkelompok.",
         topics: ["Logistik kemanusiaan", "Penempatan awal bantuan", "Paparan banjir", "Kerusakan jalan berkorelasi"]
@@ -588,6 +588,13 @@ PORTFOLIO.i18n.id = {
     awardTypes: { "competition": "Penghargaan kompetisi", "scholarship": "Beasiswa", "program": "Pengembangan kepemimpinan" },
 
     awards: {
+      "aic-2026": {
+        short: "Presenter Terbaik, AIC 2026",
+        title: "Presenter Terbaik",
+        eventDetail: "Annual International Conference ke-16, Universitas Syiah Kuala, Banda Aceh",
+        date: "November 2026",
+        detail: "Diberikan pada sesi paralel Sains dan Teknik dalam konferensi tersebut, 4-5 November 2026."
+      },
       "tmic-2026": {
         short: "Presenter Terbaik, TMIC 2026",
         title: "Presenter Terbaik",

@@ -508,7 +508,8 @@ figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; line-heigh
 .award-card.no-img { grid-template-columns: minmax(0, 1fr); }
 .award-body { display: flex; flex-direction: column; min-width: 0; }
 .award-body .pub-foot, .award-body .cert-link { margin-top: auto; }
-.award-body .cert-link { align-self: flex-start; }
+.award-body .cert-link { align-self: flex-start; min-width: 0; }
+.award-body .cert-label { white-space: normal; }
 .award-body .pub-foot + .cert-link { margin-top: 12px; }
 .award-body > :nth-last-child(2):not(.pub-foot):not(.cert-link) { margin-bottom: 14px; }
 .award-card:last-child:nth-child(odd) { grid-column: 1 / -1; }

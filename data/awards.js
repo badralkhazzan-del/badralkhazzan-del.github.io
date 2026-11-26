@@ -19,6 +19,19 @@ PORTFOLIO.awardTypes = {
 
 PORTFOLIO.awards = [
   {
+    id: "aic-2026",
+    short: "Best Presenter, AIC 2026",
+    type: "competition",
+    title: "Best Presenter",
+    event: "AIC 2026",
+    eventDetail: "16th Annual International Conference, Universitas Syiah Kuala, Banda Aceh",
+    for: "Where Floods Strike and How Roads Fail: Testing Two Assumptions of Relief Pre-Positioning",
+    date: "November 2026",
+    detail: "Awarded in the Sciences and Engineering parallel session of the conference, 4-5 November 2026.",
+    research: "relief-prepositioning",
+    certificate: { src: "assets/img/certificates/aic-2026", w: 1600, h: 1132, alt: "Certificate of Appreciation from the 16th Annual International Conference (AIC) 2026, Universitas Syiah Kuala, naming Badr Aldeen Al-Khazan Best Presenter in the Sciences and Engineering parallel session, held on 4-5 November 2026" }
+  },
+  {
     id: "tmic-2026",
     short: "Best Presenter, TMIC 2026",
     type: "competition",
