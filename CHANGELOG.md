@@ -2,6 +2,11 @@
 
 Meaningful updates to the portfolio. Newest first. Also update `lastUpdated` in `data/site.js`.
 
+## 2026-11-26 · Best Presenter at AIC 2026
+
+- Added the Best Presenter award from the 16th Annual International Conference (AIC) 2026, Universitas Syiah Kuala, with its certificate, linked to the relief pre-positioning paper. That paper now reads "Presented; Best Presenter award". Indonesian and Arabic texts included.
+- Certificate buttons on award cards now wrap instead of spilling out of narrow cards.
+
 ## 2026-11-18 · Fifth conference paper
 
 - Added "Heat-Aware Routing and Rest Scheduling for Motorcycle Couriers under Indonesia's Workplace Heat Regulation" (CENTIVE) as an accepted conference paper, with Indonesian and Arabic texts. No link, DOI or conference date is shown because none is official yet.

@@ -60,7 +60,7 @@ PORTFOLIO.research = [
     status: "conference",
     year: 2026,
     venue: "16th AIC 2026, Universitas Syiah Kuala",
-    statusDetail: "Accepted for presentation",
+    statusDetail: "Presented; Best Presenter award",
     authors: ["Badr Aldeen Al-Khazan"],
     summary:
       "Tests two common assumptions of relief pre-positioning, that every district is equally likely to flood and that roads fail independently, for the 21 mainland regencies of Aceh, Indonesia. A two-stage stochastic model built only from public data decides where to store relief stock on a 2,107 km road network, and the plans were tested on simulated floods and on the November 2025 Cyclone Senyar floods, which were not used to build any plan. In the real flood, exposure taken from national village records reduced unmet demand from 57.2% to 44.3%, while linked road failures helped mainly because road cuts arrive in clusters.",

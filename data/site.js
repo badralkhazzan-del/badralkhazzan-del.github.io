@@ -26,7 +26,7 @@ PORTFOLIO.site = {
   location: "Yogyakarta, Indonesia",
 
   // Update this whenever the portfolio content changes (YYYY-MM-DD).
-  lastUpdated: "2026-11-18",
+  lastUpdated: "2026-11-26",
 
   // Final public address of the site. Change it here and in the <meta property="og:*"> tags
   // if the site moves (see README, "Changing the site address").
@@ -42,7 +42,7 @@ PORTFOLIO.site = {
   },
 
   cv: {
-    file: "assets/Badr_Aldeen_CV.pdf?v=20261023",
+    file: "assets/Badr_Aldeen_CV.pdf?v=20261126",
     // Image of page 1, shown where the browser cannot display PDFs (regenerate when the CV changes; see README).
     preview: "assets/cv-preview-20261022",
     previewW: 1241,
