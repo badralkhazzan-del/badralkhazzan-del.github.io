@@ -327,7 +327,6 @@
           "<div><h2>" + esc(t("Connect")) + "</h2><ul>" +
             '<li><a class="ltr" href="mailto:' + esc(L.email) + '">' + esc(L.email) + "</a></li>" +
             '<li><a href="' + esc(L.linkedin) + '" rel="me noopener">LinkedIn</a></li>' +
-            '<li><a href="' + esc(L.github) + '" rel="me noopener">GitHub</a></li>' +
             '<li><a href="' + esc(u(S.cv.file)) + '">' + esc(t("Download CV (PDF)")) + "</a></li>" +
           "</ul></div>" +
         "</div>" +
@@ -442,7 +441,6 @@
           "</div>" +
           '<ul class="icon-links">' +
             '<li><a href="' + esc(L.linkedin) + '" rel="me noopener">' + icon("linkedin") + "LinkedIn</a></li>" +
-            '<li><a href="' + esc(L.github) + '" rel="me noopener">' + icon("github") + "GitHub</a></li>" +
             '<li><a href="mailto:' + esc(L.email) + '">' + icon("mail") + esc(t("Email")) + "</a></li>" +
             '<li><a href="contact.html">' + icon("arrow") + esc(t("Contact")) + "</a></li>" +
           "</ul>" +
@@ -938,7 +936,6 @@
       '<li><div class="contact-item"><span class="ci-icon">' + icon("mail") + '</span><a href="mailto:' + esc(L.email) + '" style="text-decoration:none;color:inherit"><strong>' + esc(t("Email")) + '</strong><span class="ltr">' + esc(L.email) + "</span></a>" +
         '<button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="' + esc(L.email) + '">' + icon("copy") + "<span>" + esc(t("Copy")) + "</span></button></div></li>" +
       '<li><a class="contact-item" href="' + esc(L.linkedin) + '" rel="me noopener"><span class="ci-icon">' + icon("linkedin") + "</span><span><strong>LinkedIn</strong><span>" + esc(t("Professional profile and updates")) + "</span></span></a></li>" +
-      '<li><a class="contact-item" href="' + esc(L.github) + '" rel="me noopener"><span class="ci-icon">' + icon("github") + '</span><span><strong>GitHub</strong><span class="ltr">' + esc(L.github.replace("https://", "")) + "</span></span></a></li>" +
       '<li><div class="contact-item"><span class="ci-icon">' + icon("pin") + "</span><span><strong>" + esc(t("Location")) + "</strong><span>" + esc(S.location) + "</span></span></div></li>";
 
     fill("page-content",
@@ -983,7 +980,7 @@
       address: { "@type": "PostalAddress", addressLocality: "Yogyakarta", addressCountry: "ID" },
       knowsAbout: ["Industrial Engineering", "Operations Research", "Supply Chain Management", "Decision Analytics", "Simulation", "Optimization"],
       knowsLanguage: ((P.education || {}).languages || []).map(function (l) { return l.name; }),
-      sameAs: [L.linkedin, L.github].filter(Boolean),
+      sameAs: [L.linkedin].filter(Boolean),
       hasCredential: ((P.education || {}).certifications || []).filter(function (c) { return c.id === "capm"; }).map(function (c) {
         return { "@type": "EducationalOccupationalCredential", name: c.name, recognizedBy: { "@type": "Organization", name: "Project Management Institute" } };
       }),

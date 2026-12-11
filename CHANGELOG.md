@@ -2,6 +2,12 @@
 
 Meaningful updates to the portfolio. Newest first. Also update `lastUpdated` in `data/site.js`.
 
+## 2026-12-11 · Fonts served from this site, GPA 3.89, no GitHub links
+
+- Fonts (Inter, Source Serif 4, IBM Plex Sans Arabic, Noto Naskh Arabic) are now stored in `assets/fonts/` and loaded by `assets/css/fonts.css`, not from Google Fonts. Google is blocked in mainland China, so pages could hang there while waiting for the fonts. The pages look the same. Font files come from Fontsource (SIL Open Font License 1.1), Latin, Latin Extended and Arabic only.
+- GitHub links removed from the Home page, footer and Contact page.
+- GPA corrected to 3.89 / 4.00 (Home page and Education page, set in `data/education.js`). The downloadable CV PDF still says 3.90 until it is replaced.
+
 ## 2026-11-26 · Best Presenter at AIC 2026
 
 - Added the Best Presenter award from the 16th Annual International Conference (AIC) 2026, Universitas Syiah Kuala, with its certificate, linked to the relief pre-positioning paper. That paper now reads "Presented; Best Presenter award". Indonesian and Arabic texts included.
